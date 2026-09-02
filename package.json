@@ -1,0 +1,14 @@
+{
+  "name": "copy-window-urls",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that copies the URLs of all tabs in the current window to the clipboard.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "icon": "python3 scripts/generate-icon.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

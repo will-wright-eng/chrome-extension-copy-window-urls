@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Copy Window URLs</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <p id="tab-count" class="tab-count" aria-live="polite">Counting tabs…</p>
+
+      <div class="formats">
+        <button type="button" data-format="plain">
+          Plain URLs
+          <span class="hint">one per line</span>
+        </button>
+        <button type="button" data-format="markdown">
+          Markdown
+          <span class="hint">- [Title](url)</span>
+        </button>
+        <button type="button" data-format="titleUrl">
+          Title + URL
+          <span class="hint">title ⏎ url</span>
+        </button>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

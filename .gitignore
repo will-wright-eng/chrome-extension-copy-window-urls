@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Node (tests only — no runtime dependencies)
+node_modules/
+
+# Packaged extension artifacts
+*.zip
+*.crx
+*.pem
